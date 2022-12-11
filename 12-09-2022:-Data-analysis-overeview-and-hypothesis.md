@@ -9,7 +9,7 @@ Investigate if the popularity of databases (the number of citations of the datab
 
 **Methods** : Distribution of the databases number of citations based on their range number. 
 
-**Potential visualizations**: Boxplot/histogram
+**Potential visualizations**: Pie chart 
 
 2. How many databases with a very high number of citations (more than 100 citations) are old databases (published more than 10 years ago) ?
 
@@ -17,7 +17,7 @@ Investigate if the popularity of databases (the number of citations of the datab
 
 **Methods** : View distribution for databases published 10 years ago based on the number of citations.  
 
-**Potential visualizations**: Histogram 
+**Potential visualizations**: Bar/column 
 
 3. Are databases with a high or medium number of citations less susceptible to be discontinued than databases with a low or no citations?
 
