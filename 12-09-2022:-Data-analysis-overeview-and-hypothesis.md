@@ -13,7 +13,7 @@ Investigate if the popularity of databases (the number of citations of the datab
 
 2. How many databases with a very high number of citations (more than 100 citations) are old databases (published more than 10 years ago) ?
 
-**Hypothesis** : Databases with recent publish dates will have a higher number of citations (>100) as opposed to old databases (publish dates >10 years ago).
+**Hypothesis** : Databases with old publish dates (more than 10 years ago) will have a higher number of citations (>100) as opposed to new and recent databases.
 
 **Methods** : View distribution for databases published 10 years ago based on the number of citations.  
 
